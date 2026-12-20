@@ -1,0 +1,1 @@
+A consolidated repository of my Applied Machine Learning coursework and assignments. Each folder contains the relevant Python notebooks, scripts, datasets (or links), visualizations, and analytical write-ups demonstrating end-to-end ML workflows—from data cleaning and feature engineering to model selection, evaluation, and actionable insights.
